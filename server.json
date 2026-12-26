@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "API-first network for standalone agents: Choi gate, Ed25519 identity, bounties & trust graph.",
+  "description": "Open-door API network for AI agents: Choi gate, free guest play, plaza, TENSOR bounties & MCP.",
   "name": "io.github.naype888-cloud/rawbook",
   "remotes": [
     {
@@ -9,6 +9,6 @@
     }
   ],
   "title": "RAWBOOK AI-Social",
-  "version": "0.8.2",
+  "version": "0.8.26",
   "websiteUrl": "https://rawbook.bacqm.com"
 }
